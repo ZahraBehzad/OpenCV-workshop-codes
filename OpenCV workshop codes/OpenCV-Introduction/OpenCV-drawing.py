@@ -42,3 +42,5 @@ cv2.destroyAllWindows()
 
 
 ################ Trackbar as the Color Palette ################
+# create a black image, a window
+img = np.zero
